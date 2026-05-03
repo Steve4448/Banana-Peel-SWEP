@@ -1,0 +1,12 @@
+{
+	"title"		:	"Banana Peel",
+	"type"		:	"weapon",
+	"tags"		:	["fun"],
+	"ignore"	:	[
+		"*.png",
+		"*.jpg",
+		"*.gma",
+		"*.smd",
+		"*.qc"
+	]
+}
